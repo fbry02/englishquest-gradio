@@ -1,4 +1,4 @@
-# EnglishQuest – Pilihan A (Gradio / Python)
+# EnglishQuest 
 
 Aplikasi belajar bahasa Inggris untuk siswa SMP dan SMA, dibuat dengan Python + Gradio.
 
